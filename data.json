@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06 03:53",
+  "actualizado": "2026-12-06 18:37",
   "totalPlantas": 29,
   "plantas": [
     {
@@ -8,32 +8,32 @@
       "kwp": 6.6,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 158.0,
-      "bateriaSOC": 51.0,
+      "potenciaActual": 188.0,
+      "consumoActual": 301.0,
+      "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 4.0,
-        "grid": 0.0,
-        "purchase": 0.2,
-        "charge": 0.0,
-        "discharge": 3.8
+        "generation": 44.4,
+        "consumption": 46.0,
+        "grid": 0.2,
+        "purchase": 9.1,
+        "charge": 16.4,
+        "discharge": 9.1
       },
       "mes": {
-        "generation": 202.7,
-        "consumption": 233.4,
-        "grid": 1.6,
-        "purchase": 34.6,
-        "charge": 67.0,
-        "discharge": 64.7
+        "generation": 247.1,
+        "consumption": 275.8,
+        "grid": 1.8,
+        "purchase": 43.5,
+        "charge": 83.4,
+        "discharge": 70.4
       },
       "anio": {
-        "generation": 6141.4,
-        "consumption": 10448.8,
-        "grid": 22.8,
-        "purchase": 4526.7,
-        "charge": 2310.3,
-        "discharge": 2113.8
+        "generation": 6185.8,
+        "consumption": 10491.2,
+        "grid": 23.0,
+        "purchase": 4535.6,
+        "charge": 2326.7,
+        "discharge": 2119.5
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -44,31 +44,31 @@
       "kwp": 5.5,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 1607.0,
-      "bateriaSOC": 35.0,
+      "potenciaActual": 48.0,
+      "consumoActual": 64.0,
+      "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 2.9,
+        "generation": 8.5,
+        "consumption": 8.2,
         "grid": 0.0,
-        "purchase": 2.9,
-        "charge": 0.0,
+        "purchase": 6.8,
+        "charge": 7.1,
         "discharge": 0.0
       },
       "mes": {
-        "generation": 51.7,
-        "consumption": 66.4,
+        "generation": 60.2,
+        "consumption": 72.2,
         "grid": 0.0,
-        "purchase": 19.8,
-        "charge": 32.2,
+        "purchase": 24.2,
+        "charge": 39.3,
         "discharge": 27.1
       },
       "anio": {
-        "generation": 2733.9,
-        "consumption": 5548.4,
+        "generation": 2742.4,
+        "consumption": 5554.2,
         "grid": 1.2,
-        "purchase": 2930.5,
-        "charge": 1474.2,
+        "purchase": 2934.9,
+        "charge": 1481.3,
         "discharge": 1359.4
       },
       "alertas3d": 0,
@@ -80,32 +80,32 @@
       "kwp": 6.7,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 323.0,
-      "bateriaSOC": 65.0,
+      "potenciaActual": 78.0,
+      "consumoActual": 1268.0,
+      "bateriaSOC": 85.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 1.5,
+        "generation": 16.2,
+        "consumption": 15.8,
         "grid": 0.0,
-        "purchase": 0.0,
-        "charge": 0.0,
-        "discharge": 1.5
+        "purchase": 0.3,
+        "charge": 6.4,
+        "discharge": 5.7
       },
       "mes": {
-        "generation": 57.0,
-        "consumption": 71.3,
+        "generation": 73.2,
+        "consumption": 85.7,
         "grid": 0.0,
-        "purchase": 14.8,
-        "charge": 31.7,
-        "discharge": 31.2
+        "purchase": 15.1,
+        "charge": 38.1,
+        "discharge": 35.5
       },
       "anio": {
-        "generation": 2862.5,
-        "consumption": 5924.6,
+        "generation": 2878.7,
+        "consumption": 5939.0,
         "grid": 0.0,
-        "purchase": 3152.8,
-        "charge": 1361.2,
-        "discharge": 1270.5
+        "purchase": 3153.1,
+        "charge": 1367.6,
+        "discharge": 1274.8
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -116,31 +116,31 @@
       "kwp": 4.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 108.0,
+      "potenciaActual": 196.0,
+      "consumoActual": 162.0,
       "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 0.8,
+        "generation": 3.7,
+        "consumption": 5.0,
         "grid": 0.0,
-        "purchase": 0.8,
-        "charge": 0.0,
+        "purchase": 1.5,
+        "charge": 0.2,
         "discharge": 0.0
       },
       "mes": {
-        "generation": 20.9,
-        "consumption": 48.4,
+        "generation": 24.6,
+        "consumption": 52.7,
         "grid": 0.0,
-        "purchase": 29.2,
-        "charge": 1.7,
+        "purchase": 30.0,
+        "charge": 1.9,
         "discharge": 0.0
       },
       "anio": {
-        "generation": 857.8,
-        "consumption": 2174.4,
+        "generation": 861.5,
+        "consumption": 2178.7,
         "grid": 0.0,
-        "purchase": 1388.4,
-        "charge": 74.4,
+        "purchase": 1389.2,
+        "charge": 74.6,
         "discharge": 2.6
       },
       "alertas3d": 0,
@@ -188,32 +188,32 @@
       "kwp": 10.8,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 475.0,
-      "bateriaSOC": 40.0,
+      "potenciaActual": 2246.0,
+      "consumoActual": 7408.0,
+      "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 5.5,
+        "generation": 28.5,
+        "consumption": 50.8,
         "grid": 0.0,
-        "purchase": 5.5,
-        "charge": 0.0,
-        "discharge": 0.0
+        "purchase": 28.9,
+        "charge": 6.7,
+        "discharge": 0.1
       },
       "mes": {
-        "generation": 103.4,
-        "consumption": 165.0,
+        "generation": 131.9,
+        "consumption": 210.4,
         "grid": 0.0,
-        "purchase": 63.2,
-        "charge": 33.4,
-        "discharge": 31.8
+        "purchase": 86.7,
+        "charge": 40.1,
+        "discharge": 31.9
       },
       "anio": {
-        "generation": 3834.6,
-        "consumption": 8085.8,
+        "generation": 3863.1,
+        "consumption": 8131.2,
         "grid": 8.3,
-        "purchase": 4345.4,
-        "charge": 1597.5,
-        "discharge": 1505.0
+        "purchase": 4368.9,
+        "charge": 1604.2,
+        "discharge": 1505.1
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -224,32 +224,32 @@
       "kwp": 4.68,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 464.0,
-      "bateriaSOC": 47.0,
+      "potenciaActual": 358.0,
+      "consumoActual": 629.0,
+      "bateriaSOC": 96.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 2.1,
+        "generation": 13.0,
+        "consumption": 11.1,
         "grid": 0.0,
-        "purchase": 0.0,
-        "charge": 0.0,
-        "discharge": 2.1
+        "purchase": 1.1,
+        "charge": 6.3,
+        "discharge": 3.3
       },
       "mes": {
-        "generation": 61.7,
-        "consumption": 72.2,
+        "generation": 74.7,
+        "consumption": 81.4,
         "grid": 0.0,
-        "purchase": 11.9,
-        "charge": 25.3,
-        "discharge": 23.9
+        "purchase": 13.0,
+        "charge": 31.6,
+        "discharge": 25.3
       },
       "anio": {
-        "generation": 3305.9,
-        "consumption": 5184.5,
+        "generation": 3318.9,
+        "consumption": 5193.7,
         "grid": 0.0,
-        "purchase": 1887.2,
-        "charge": 1281.2,
-        "discharge": 1272.6
+        "purchase": 1888.3,
+        "charge": 1287.5,
+        "discharge": 1274.0
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -260,32 +260,32 @@
       "kwp": 7.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 427.0,
+      "potenciaActual": 660.0,
+      "consumoActual": 1588.0,
       "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 1.4,
+        "generation": 6.0,
+        "consumption": 8.1,
         "grid": 0.0,
-        "purchase": 1.7,
-        "charge": 0.0,
-        "discharge": 0.1
+        "purchase": 5.2,
+        "charge": 0.9,
+        "discharge": 0.2
       },
       "mes": {
-        "generation": 44.0,
-        "consumption": 45.9,
+        "generation": 50.0,
+        "consumption": 52.7,
         "grid": 0.0,
-        "purchase": 21.2,
-        "charge": 16.9,
-        "discharge": 13.3
+        "purchase": 24.8,
+        "charge": 17.8,
+        "discharge": 13.4
       },
       "anio": {
-        "generation": 2487.5,
-        "consumption": 3692.5,
+        "generation": 2493.5,
+        "consumption": 3699.3,
         "grid": 0.3,
-        "purchase": 2360.8,
-        "charge": 950.3,
-        "discharge": 801.3
+        "purchase": 2364.4,
+        "charge": 951.2,
+        "discharge": 801.4
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -296,32 +296,32 @@
       "kwp": 21.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 91.0,
-      "bateriaSOC": 99.0,
+      "potenciaActual": 2090.0,
+      "consumoActual": 4117.0,
+      "bateriaSOC": 97.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 0.2,
+        "generation": 44.0,
+        "consumption": 39.3,
         "grid": 0.0,
         "purchase": 0.0,
-        "charge": 0.0,
-        "discharge": 0.8
+        "charge": 4.7,
+        "discharge": 6.0
       },
       "mes": {
-        "generation": 253.0,
-        "consumption": 215.9,
+        "generation": 296.3,
+        "consumption": 254.4,
         "grid": 0.0,
         "purchase": 0.0,
-        "charge": 75.4,
-        "discharge": 78.5
+        "charge": 80.1,
+        "discharge": 83.5
       },
       "anio": {
-        "generation": 2918.5,
-        "consumption": 1767.9,
+        "generation": 2961.8,
+        "consumption": 1806.4,
         "grid": 0.0,
         "purchase": 0.0,
-        "charge": 1296.5,
-        "discharge": 1399.4
+        "charge": 1301.2,
+        "discharge": 1404.4
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -332,32 +332,32 @@
       "kwp": 5.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 23.0,
-      "consumoActual": 481.0,
-      "bateriaSOC": 36.0,
+      "potenciaActual": 387.0,
+      "consumoActual": 2078.0,
+      "bateriaSOC": 79.0,
       "dia": {
-        "generation": 0.1,
-        "consumption": 3.6,
+        "generation": 19.2,
+        "consumption": 20.7,
         "grid": 0.0,
-        "purchase": 3.6,
-        "charge": 2.1,
-        "discharge": 2.0
+        "purchase": 6.8,
+        "charge": 10.8,
+        "discharge": 5.5
       },
       "mes": {
-        "generation": 91.3,
-        "consumption": 115.1,
+        "generation": 110.5,
+        "consumption": 132.6,
         "grid": 0.0,
-        "purchase": 27.8,
-        "charge": 46.6,
-        "discharge": 42.6
+        "purchase": 31.3,
+        "charge": 55.5,
+        "discharge": 46.3
       },
       "anio": {
-        "generation": 3173.2,
-        "consumption": 7666.4,
+        "generation": 3192.4,
+        "consumption": 7683.9,
         "grid": 0.0,
-        "purchase": 4633.2,
-        "charge": 1102.0,
-        "discharge": 962.0
+        "purchase": 4636.7,
+        "charge": 1110.9,
+        "discharge": 965.7
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -368,32 +368,32 @@
       "kwp": 4.7,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 679.0,
-      "bateriaSOC": 30.0,
+      "potenciaActual": 920.0,
+      "consumoActual": 3210.0,
+      "bateriaSOC": 75.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 2.6,
+        "generation": 21.7,
+        "consumption": 22.3,
         "grid": 0.0,
-        "purchase": 3.1,
-        "charge": 0.0,
-        "discharge": 0.0
+        "purchase": 9.2,
+        "charge": 8.7,
+        "discharge": 3.5
       },
       "mes": {
-        "generation": 89.6,
-        "consumption": 106.5,
+        "generation": 111.3,
+        "consumption": 126.4,
         "grid": 0.0,
-        "purchase": 36.9,
-        "charge": 40.5,
-        "discharge": 41.3
+        "purchase": 43.2,
+        "charge": 49.2,
+        "discharge": 44.8
       },
       "anio": {
-        "generation": 2098.6,
-        "consumption": 3107.0,
+        "generation": 2120.3,
+        "consumption": 3126.9,
         "grid": 0.0,
-        "purchase": 1754.0,
-        "charge": 1063.1,
-        "discharge": 1056.0
+        "purchase": 1760.3,
+        "charge": 1071.8,
+        "discharge": 1059.5
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -404,32 +404,32 @@
       "kwp": 9.4,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 302.0,
-      "bateriaSOC": 30.0,
+      "potenciaActual": 420.0,
+      "consumoActual": 240.0,
+      "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 2.4,
+        "generation": 16.4,
+        "consumption": 9.4,
         "grid": 0.0,
-        "purchase": 2.4,
-        "charge": 0.0,
-        "discharge": 0.4
+        "purchase": 5.3,
+        "charge": 9.6,
+        "discharge": 0.5
       },
       "mes": {
-        "generation": 64.7,
-        "consumption": 86.6,
+        "generation": 81.1,
+        "consumption": 93.7,
         "grid": 0.0,
-        "purchase": 41.2,
-        "charge": 35.7,
-        "discharge": 37.3
+        "purchase": 44.1,
+        "charge": 45.3,
+        "discharge": 37.5
       },
       "anio": {
-        "generation": 1781.7,
-        "consumption": 2554.6,
+        "generation": 1798.1,
+        "consumption": 2561.7,
         "grid": 0.8,
-        "purchase": 1451.0,
-        "charge": 916.8,
-        "discharge": 824.5
+        "purchase": 1453.9,
+        "charge": 926.4,
+        "discharge": 824.7
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -440,32 +440,32 @@
       "kwp": 7.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 715.0,
-      "bateriaSOC": 50.0,
+      "potenciaActual": 194.0,
+      "consumoActual": 149.0,
+      "bateriaSOC": 99.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 3.5,
+        "generation": 14.9,
+        "consumption": 14.9,
         "grid": 0.0,
-        "purchase": 1.6,
-        "charge": 0.0,
-        "discharge": 1.9
+        "purchase": 4.0,
+        "charge": 6.9,
+        "discharge": 2.9
       },
       "mes": {
-        "generation": 52.6,
-        "consumption": 74.2,
+        "generation": 67.5,
+        "consumption": 85.9,
         "grid": 0.0,
-        "purchase": 27.5,
-        "charge": 31.4,
-        "discharge": 25.5
+        "purchase": 30.2,
+        "charge": 38.3,
+        "discharge": 26.5
       },
       "anio": {
-        "generation": 1768.8,
-        "consumption": 2600.0,
+        "generation": 1783.7,
+        "consumption": 2611.7,
         "grid": 0.0,
-        "purchase": 1060.1,
-        "charge": 1158.0,
-        "discharge": 929.1
+        "purchase": 1062.8,
+        "charge": 1164.9,
+        "discharge": 930.1
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -476,32 +476,32 @@
       "kwp": 7.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 4.0,
-      "consumoActual": 792.0,
-      "bateriaSOC": 79.0,
+      "potenciaActual": 281.0,
+      "consumoActual": 629.0,
+      "bateriaSOC": 85.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 2.9,
+        "generation": 8.9,
+        "consumption": 15.8,
         "grid": 0.0,
-        "purchase": 2.9,
-        "charge": 0.0,
-        "discharge": 0.0
+        "purchase": 7.9,
+        "charge": 1.1,
+        "discharge": 0.1
       },
       "mes": {
-        "generation": 46.4,
-        "consumption": 105.8,
+        "generation": 55.3,
+        "consumption": 119.0,
         "grid": 0.0,
-        "purchase": 63.7,
-        "charge": 13.1,
-        "discharge": 8.8
+        "purchase": 69.0,
+        "charge": 14.2,
+        "discharge": 8.9
       },
       "anio": {
-        "generation": 1317.3,
-        "consumption": 4321.0,
+        "generation": 1326.2,
+        "consumption": 4334.2,
         "grid": 0.0,
-        "purchase": 3127.2,
-        "charge": 456.2,
-        "discharge": 332.7
+        "purchase": 3132.5,
+        "charge": 457.3,
+        "discharge": 332.8
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -512,32 +512,32 @@
       "kwp": 9.4,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 450.0,
-      "bateriaSOC": 39.0,
+      "potenciaActual": 980.0,
+      "consumoActual": 416.0,
+      "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 1.7,
-        "grid": 0.0,
-        "purchase": 0.2,
-        "charge": 0.0,
-        "discharge": 2.0
+        "generation": 32.7,
+        "consumption": 7.5,
+        "grid": 18.0,
+        "purchase": 2.1,
+        "charge": 9.0,
+        "discharge": 2.6
       },
       "mes": {
-        "generation": 243.3,
-        "consumption": 59.2,
-        "grid": 171.5,
-        "purchase": 11.8,
-        "charge": 40.0,
-        "discharge": 36.1
+        "generation": 276.0,
+        "consumption": 65.2,
+        "grid": 189.5,
+        "purchase": 13.7,
+        "charge": 49.0,
+        "discharge": 36.9
       },
       "anio": {
-        "generation": 4433.1,
-        "consumption": 2951.5,
-        "grid": 2261.0,
-        "purchase": 1462.0,
-        "charge": 1203.4,
-        "discharge": 1084.6
+        "generation": 4465.8,
+        "consumption": 2957.5,
+        "grid": 2279.0,
+        "purchase": 1463.9,
+        "charge": 1212.4,
+        "discharge": 1085.4
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -548,32 +548,32 @@
       "kwp": 4.7,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 289.0,
-      "bateriaSOC": 51.0,
+      "potenciaActual": 901.0,
+      "consumoActual": 171.0,
+      "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 1.1,
-        "grid": 0.0,
-        "purchase": 0.0,
-        "charge": 0.0,
-        "discharge": 1.1
+        "generation": 19.0,
+        "consumption": 6.1,
+        "grid": 11.7,
+        "purchase": 0.1,
+        "charge": 3.2,
+        "discharge": 1.9
       },
       "mes": {
-        "generation": 114.4,
-        "consumption": 39.8,
-        "grid": 79.8,
-        "purchase": 3.5,
-        "charge": 14.4,
-        "discharge": 16.1
+        "generation": 133.4,
+        "consumption": 44.9,
+        "grid": 91.5,
+        "purchase": 3.6,
+        "charge": 17.6,
+        "discharge": 17.0
       },
       "anio": {
-        "generation": 2174.8,
-        "consumption": 943.1,
-        "grid": 1522.9,
-        "purchase": 271.4,
-        "charge": 249.9,
-        "discharge": 269.7
+        "generation": 2193.8,
+        "consumption": 948.2,
+        "grid": 1534.6,
+        "purchase": 271.5,
+        "charge": 253.1,
+        "discharge": 270.6
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -584,32 +584,32 @@
       "kwp": 4.7,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 442.0,
-      "bateriaSOC": 52.0,
+      "potenciaActual": 103.0,
+      "consumoActual": 359.0,
+      "bateriaSOC": 98.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 1.8,
+        "generation": 11.6,
+        "consumption": 10.4,
         "grid": 0.0,
-        "purchase": 0.2,
-        "charge": 0.0,
-        "discharge": 1.6
+        "purchase": 2.4,
+        "charge": 5.9,
+        "discharge": 2.3
       },
       "mes": {
-        "generation": 44.1,
-        "consumption": 56.8,
+        "generation": 55.7,
+        "consumption": 65.5,
         "grid": 0.0,
-        "purchase": 16.1,
-        "charge": 27.1,
-        "discharge": 23.7
+        "purchase": 18.3,
+        "charge": 33.0,
+        "discharge": 24.5
       },
       "anio": {
-        "generation": 1281.5,
-        "consumption": 2438.2,
+        "generation": 1293.1,
+        "consumption": 2446.9,
         "grid": 0.0,
-        "purchase": 1303.1,
-        "charge": 818.2,
-        "discharge": 671.8
+        "purchase": 1305.3,
+        "charge": 824.1,
+        "discharge": 672.6
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -620,32 +620,32 @@
       "kwp": 5.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 138.0,
-      "bateriaSOC": 50.0,
+      "potenciaActual": 449.0,
+      "consumoActual": 1222.0,
+      "bateriaSOC": 99.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 1.2,
-        "grid": 0.0,
-        "purchase": 0.3,
-        "charge": 0.0,
-        "discharge": 0.9
+        "generation": 25.2,
+        "consumption": 19.4,
+        "grid": 8.4,
+        "purchase": 4.4,
+        "charge": 3.2,
+        "discharge": 1.4
       },
       "mes": {
-        "generation": 134.4,
-        "consumption": 64.8,
-        "grid": 84.3,
-        "purchase": 14.3,
-        "charge": 11.2,
-        "discharge": 11.6
+        "generation": 159.6,
+        "consumption": 83.1,
+        "grid": 92.7,
+        "purchase": 18.5,
+        "charge": 14.4,
+        "discharge": 12.1
       },
       "anio": {
-        "generation": 2453.0,
-        "consumption": 1064.9,
-        "grid": 1521.5,
-        "purchase": 186.0,
-        "charge": 316.2,
-        "discharge": 263.6
+        "generation": 2478.2,
+        "consumption": 1083.2,
+        "grid": 1529.9,
+        "purchase": 190.2,
+        "charge": 319.4,
+        "discharge": 264.1
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -656,30 +656,30 @@
       "kwp": 10.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 1611.0,
+      "potenciaActual": 328.0,
+      "consumoActual": 281.0,
       "bateriaSOC": null,
       "dia": {
-        "generation": 0.0,
-        "consumption": 5.8,
+        "generation": 3.9,
+        "consumption": 14.1,
         "grid": 0.0,
-        "purchase": 5.8,
+        "purchase": 10.2,
         "charge": 0.0,
         "discharge": 0.0
       },
       "mes": {
-        "generation": 114.9,
-        "consumption": 186.9,
+        "generation": 118.8,
+        "consumption": 195.7,
         "grid": 0.0,
-        "purchase": 72.0,
+        "purchase": 76.9,
         "charge": 0.0,
         "discharge": 0.0
       },
       "anio": {
-        "generation": 1599.4,
-        "consumption": 3581.3,
+        "generation": 1603.3,
+        "consumption": 3590.1,
         "grid": 0.0,
-        "purchase": 1981.9,
+        "purchase": 1986.8,
         "charge": 0.0,
         "discharge": 0.0
       },
@@ -691,29 +691,29 @@
       "nombre": "Damian Frangi (Lobos)",
       "kwp": 2.5,
       "tipo": "EXCESS",
-      "estado": "ALL_OFFLINE",
-      "potenciaActual": 130.1,
-      "consumoActual": 130.0,
+      "estado": "NORMAL",
+      "potenciaActual": 125.4,
+      "consumoActual": 125.0,
       "bateriaSOC": null,
       "dia": {
-        "generation": 0.0,
-        "consumption": 0.0,
+        "generation": 1.6,
+        "consumption": 1.6,
         "grid": 0.0,
         "purchase": 0.0,
         "charge": 0.0,
         "discharge": 0.0
       },
       "mes": {
-        "generation": 9.3,
-        "consumption": 9.3,
+        "generation": 10.9,
+        "consumption": 10.9,
         "grid": 0.0,
         "purchase": 0.0,
         "charge": 0.0,
         "discharge": 0.0
       },
       "anio": {
-        "generation": 250.9,
-        "consumption": 1013.3,
+        "generation": 252.5,
+        "consumption": 1014.9,
         "grid": 22.7,
         "purchase": 785.0,
         "charge": 0.0,
@@ -728,32 +728,32 @@
       "kwp": 22.0,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 5545.0,
-      "bateriaSOC": 30.0,
+      "potenciaActual": 3153.0,
+      "consumoActual": 7611.0,
+      "bateriaSOC": 91.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 31.3,
+        "generation": 83.5,
+        "consumption": 166.4,
         "grid": 0.0,
-        "purchase": 22.5,
-        "charge": 0.0,
-        "discharge": 8.8
+        "purchase": 84.6,
+        "charge": 15.2,
+        "discharge": 13.5
       },
       "mes": {
-        "generation": 268.8,
-        "consumption": 492.2,
+        "generation": 352.3,
+        "consumption": 629.8,
         "grid": 0.0,
-        "purchase": 219.0,
-        "charge": 68.9,
-        "discharge": 73.3
+        "purchase": 283.6,
+        "charge": 84.1,
+        "discharge": 78.0
       },
       "anio": {
-        "generation": 5671.0,
-        "consumption": 11950.5,
+        "generation": 5754.5,
+        "consumption": 12088.1,
         "grid": 2.9,
-        "purchase": 6409.4,
-        "charge": 1254.3,
-        "discharge": 1127.3
+        "purchase": 6474.0,
+        "charge": 1269.5,
+        "discharge": 1132.0
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -764,32 +764,32 @@
       "kwp": 7.5,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 3484.0,
-      "bateriaSOC": 50.0,
+      "potenciaActual": 159.0,
+      "consumoActual": 3362.0,
+      "bateriaSOC": 79.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 14.5,
+        "generation": 27.9,
+        "consumption": 72.1,
         "grid": 0.0,
-        "purchase": 11.3,
-        "charge": 0.0,
-        "discharge": 3.2
+        "purchase": 45.7,
+        "charge": 9.1,
+        "discharge": 7.6
       },
       "mes": {
-        "generation": 132.6,
-        "consumption": 253.2,
+        "generation": 160.5,
+        "consumption": 312.0,
         "grid": 0.0,
-        "purchase": 116.6,
-        "charge": 42.2,
-        "discharge": 46.2
+        "purchase": 152.2,
+        "charge": 51.3,
+        "discharge": 50.6
       },
       "anio": {
-        "generation": 1135.3,
-        "consumption": 1392.9,
+        "generation": 1163.2,
+        "consumption": 1451.7,
         "grid": 0.0,
-        "purchase": 256.6,
-        "charge": 500.9,
-        "discharge": 501.9
+        "purchase": 292.2,
+        "charge": 510.0,
+        "discharge": 506.3
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -800,32 +800,32 @@
       "kwp": 8.7,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 1130.0,
-      "bateriaSOC": 60.0,
+      "potenciaActual": 647.0,
+      "consumoActual": 2504.0,
+      "bateriaSOC": 99.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 6.8,
+        "generation": 39.1,
+        "consumption": 29.5,
         "grid": 0.0,
-        "purchase": 0.4,
-        "charge": 0.0,
-        "discharge": 6.4
+        "purchase": 4.7,
+        "charge": 24.5,
+        "discharge": 10.2
       },
       "mes": {
-        "generation": 133.9,
-        "consumption": 172.3,
+        "generation": 173.0,
+        "consumption": 195.5,
         "grid": 0.0,
-        "purchase": 25.6,
-        "charge": 69.9,
-        "discharge": 82.7
+        "purchase": 29.9,
+        "charge": 94.4,
+        "discharge": 87.0
       },
       "anio": {
-        "generation": 1410.7,
-        "consumption": 1772.6,
+        "generation": 1449.8,
+        "consumption": 1795.8,
         "grid": 0.0,
-        "purchase": 412.7,
-        "charge": 880.8,
-        "discharge": 830.0
+        "purchase": 417.0,
+        "charge": 905.3,
+        "discharge": 834.3
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -836,31 +836,31 @@
       "kwp": 0.01,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 3.0,
-      "consumoActual": 3679.0,
+      "potenciaActual": 126.0,
+      "consumoActual": 3745.0,
       "bateriaSOC": 98.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 15.2,
+        "generation": 12.5,
+        "consumption": 63.6,
         "grid": 0.0,
-        "purchase": 15.3,
-        "charge": 0.1,
+        "purchase": 51.8,
+        "charge": 0.7,
         "discharge": 0.0
       },
       "mes": {
-        "generation": 72.9,
-        "consumption": 454.0,
+        "generation": 85.4,
+        "consumption": 503.6,
         "grid": 0.0,
-        "purchase": 385.9,
-        "charge": 4.9,
+        "purchase": 423.6,
+        "charge": 5.5,
         "discharge": 0.1
       },
       "anio": {
-        "generation": 251.0,
-        "consumption": 5366.1,
+        "generation": 263.5,
+        "consumption": 5415.7,
         "grid": 0.0,
-        "purchase": 5186.9,
-        "charge": 76.3,
+        "purchase": 5224.6,
+        "charge": 76.9,
         "discharge": 4.5
       },
       "alertas3d": 0,
@@ -873,30 +873,30 @@
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
       "potenciaActual": 0.0,
-      "consumoActual": 480.0,
-      "bateriaSOC": 99.0,
+      "consumoActual": 1781.0,
+      "bateriaSOC": 100.0,
       "dia": {
         "generation": 0.0,
-        "consumption": 4.5,
+        "consumption": 23.5,
         "grid": 0.0,
-        "purchase": 4.7,
-        "charge": 0.2,
+        "purchase": 24.4,
+        "charge": 0.9,
         "discharge": 0.0
       },
       "mes": {
         "generation": 0.0,
-        "consumption": 167.2,
+        "consumption": 186.6,
         "grid": 0.0,
-        "purchase": 173.5,
-        "charge": 6.3,
+        "purchase": 193.6,
+        "charge": 7.0,
         "discharge": 0.0
       },
       "anio": {
         "generation": 0.0,
-        "consumption": 1689.8,
+        "consumption": 1709.2,
         "grid": 0.0,
-        "purchase": 1758.3,
-        "charge": 89.2,
+        "purchase": 1778.4,
+        "charge": 89.9,
         "discharge": 20.7
       },
       "alertas3d": 0,
@@ -908,30 +908,30 @@
       "kwp": 44.6,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 10458.0,
+      "potenciaActual": 6890.0,
+      "consumoActual": 13338.0,
       "bateriaSOC": null,
       "dia": {
-        "generation": 0.0,
-        "consumption": 43.0,
-        "grid": 0.0,
-        "purchase": 43.0,
+        "generation": 194.0,
+        "consumption": 237.0,
+        "grid": 49.0,
+        "purchase": 98.0,
         "charge": 0.0,
         "discharge": 0.0
       },
       "mes": {
-        "generation": 837.0,
-        "consumption": 1502.0,
-        "grid": 120.0,
-        "purchase": 815.0,
+        "generation": 1031.0,
+        "consumption": 1700.0,
+        "grid": 169.0,
+        "purchase": 874.0,
         "charge": 0.0,
         "discharge": 0.0
       },
       "anio": {
-        "generation": 1390.0,
-        "consumption": 2568.0,
-        "grid": 120.0,
-        "purchase": 1351.0,
+        "generation": 1584.0,
+        "consumption": 2766.0,
+        "grid": 169.0,
+        "purchase": 1410.0,
         "charge": 0.0,
         "discharge": 0.0
       },
@@ -944,32 +944,32 @@
       "kwp": 5.6,
       "tipo": "BATTERY_BACKUP",
       "estado": "NORMAL",
-      "potenciaActual": 0.0,
-      "consumoActual": 359.0,
-      "bateriaSOC": 68.0,
+      "potenciaActual": 128.0,
+      "consumoActual": 1767.0,
+      "bateriaSOC": 100.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 1.2,
+        "generation": 7.0,
+        "consumption": 9.0,
         "grid": 0.0,
-        "purchase": 0.3,
-        "charge": 0.0,
-        "discharge": 0.9
+        "purchase": 4.9,
+        "charge": 4.5,
+        "discharge": 1.6
       },
       "mes": {
-        "generation": 41.0,
-        "consumption": 59.2,
+        "generation": 47.9,
+        "consumption": 66.9,
         "grid": 0.0,
-        "purchase": 29.2,
-        "charge": 31.9,
-        "discharge": 20.9
+        "purchase": 33.7,
+        "charge": 36.4,
+        "discharge": 21.7
       },
       "anio": {
-        "generation": 188.9,
-        "consumption": 226.8,
+        "generation": 195.8,
+        "consumption": 234.5,
         "grid": 0.0,
-        "purchase": 67.0,
-        "charge": 133.9,
-        "discharge": 104.8
+        "purchase": 71.5,
+        "charge": 138.4,
+        "discharge": 105.6
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
@@ -979,33 +979,33 @@
       "nombre": "Santiago Doldan - (Nordelta - Los Sauces)",
       "kwp": 20.0,
       "tipo": "BATTERY_BACKUP",
-      "estado": "PARTIAL_OFFLINE",
-      "potenciaActual": 0.0,
-      "consumoActual": 3038.0,
-      "bateriaSOC": 40.0,
+      "estado": "NORMAL",
+      "potenciaActual": 1022.0,
+      "consumoActual": 5903.0,
+      "bateriaSOC": 92.0,
       "dia": {
-        "generation": 0.0,
-        "consumption": 6.6,
+        "generation": 53.6,
+        "consumption": 43.2,
         "grid": 0.0,
-        "purchase": 0.0,
-        "charge": 0.0,
-        "discharge": 6.6
+        "purchase": 0.5,
+        "charge": 22.5,
+        "discharge": 11.6
       },
       "mes": {
-        "generation": 253.6,
-        "consumption": 318.7,
+        "generation": 307.2,
+        "consumption": 356.0,
         "grid": 0.1,
-        "purchase": 74.1,
-        "charge": 110.4,
-        "discharge": 101.5
+        "purchase": 74.6,
+        "charge": 132.9,
+        "discharge": 107.2
       },
       "anio": {
-        "generation": 1434.0,
-        "consumption": 1622.5,
+        "generation": 1487.6,
+        "consumption": 1659.8,
         "grid": 0.4,
-        "purchase": 208.6,
-        "charge": 598.0,
-        "discharge": 578.3
+        "purchase": 209.1,
+        "charge": 620.5,
+        "discharge": 584.0
       },
       "alertas3d": 0,
       "alertaPrincipal": ""
